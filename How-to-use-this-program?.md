@@ -1,3 +1,6 @@
+# Step1. Add a new content about your spending!
+
+## Menu num2_createItem()
 ![이미지](https://user-images.githubusercontent.com/79799635/117638283-a16ad300-b1bd-11eb-8613-4d8cc9dc69b9.png)
 
 
