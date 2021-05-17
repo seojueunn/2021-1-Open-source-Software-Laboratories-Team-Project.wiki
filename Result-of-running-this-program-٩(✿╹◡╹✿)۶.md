@@ -25,3 +25,11 @@
 ### 기록한 지출 데이터를 파일로 저장할 수 있습니다 ( •◡-)✧˖°
 ###### saveData()
 <img width="1280" alt="스크린샷 2021-05-17 오후 5 22 42" src="https://user-images.githubusercontent.com/79799635/118459862-1d719780-b737-11eb-891a-e451c555a7bd.png">
+
+--------------------------------------
+### 소비 내용, 항목, 날짜로 데이터를 검색할 수 있습니다 ٩(๑>∀<๑)۶
+###### searchName() / searchCate() / searchDate()
+<img width="1280" alt="스크린샷 2021-05-17 오후 7 30 38" src="https://user-images.githubusercontent.com/79799635/118474811-7137ad00-b746-11eb-854e-82c8e6b72606.png">
+
+#### ‼️검색어와 관련된 데이터가 존재하지 않을 경우‼️
+<img width="1280" alt="스크린샷 2021-05-17 오후 7 30 52" src="https://user-images.githubusercontent.com/79799635/118474823-7563ca80-b746-11eb-91c6-50c12867f155.png">
