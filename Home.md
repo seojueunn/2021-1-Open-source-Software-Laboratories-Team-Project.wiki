@@ -14,5 +14,10 @@
 
 
   Team Member
-* 22000350 서주은:-0
-* 22000690 정이주:->
+* 22000350 서주은:-0 [main.c / createItem() / listItem() / readItem() / loadData() / saveData() / searchName()]
+* 22000690 정이주:-> [main.c / updateItem() / deleteItem() / selectMenu() / selectDataNum() / searchCate() / searchDate()]
+
+  Schedule
+* week 9  : 주제 선정, 함수 정의 (header file)
+* week 10 : CRUD 함수 구현 (단일 데이터 다루기)
+* week 11 : 다중 데이터 처리 관련 함수 구현
